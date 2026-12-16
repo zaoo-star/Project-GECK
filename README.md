@@ -1,28 +1,9 @@
-# Project G.E.C.K.
+# Project G.E.C.K. • aktualizace osobní verze
 
-Vytvoř si vlastní osadu v pustině. Začni se třemi lidmi, postav domy podle svých plánů, přiděl lidem práci a vyšli karavanu za obchodem.
+Tato větev slouží k aktualizaci stávající instalace pro Android s identifikátorem `cz.osada.personal`. Aktualizační balíček neobsahuje herní data. Používá soubory a osadu uložené v telefonu. Hru před aktualizací neodinstalovávej.
 
-**[Stáhnout Project G.E.C.K. 0.30 pro Android](https://raw.githubusercontent.com/zaoo-star/Project-GECK/main/Project-GECK-0.30-mod.apk)**
+Od verze 0.38 se na úvodní obrazovce při spuštění vyhledá a stáhne nová verze. Kdykoliv můžeš klepnout na **Ověřit vydání**. Po kontrole balíčku klepni na **Aktualizovat** a potvrď instalaci v Androidu. Pokud přímá instalace není dostupná, vyber **Uložit APK** a otevři uložený soubor. Do osady můžeš vstoupit i offline.
 
-Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šířku, česky a bez připojení k internetu. Testovací verze pro Android 8 a novější na telefonech s ARM64. Potřebuješ vlastní instalaci Falloutu 2 na PC. APK neobsahuje původní herní data.
+Pro [veřejnou variantu](https://github.com/zaoo-star/Project-GECK/tree/main) slouží samostatná větev main. Obě varianty používají různé úložiště.
 
-## První spuštění
-
-1. Stáhni APK z odkazu výše a otevři ho v telefonu. Pokud tě Android požádá o povolení k instalaci z tohoto zdroje, ověř si původ souboru.
-2. Ze své čisté instalace Falloutu 2 na PC zkopíruj do jedné složky soubory `master.dat`, `critter.dat` a `patch000.dat`. Podsložka `data` je volitelná. Nepotřebuješ uložené pozice ani spouštěcí soubory z Windows.
-3. Přenes složku do telefonu třeba do Dokumenty/Fallout2. Můžeš také přenést ZIP bez hesla s těmito soubory. Nech místo na kopii rozbalených dat.
-4. Klepni na **Vybrat složku hry** nebo **Načíst ZIP**. U složky vyber tu, ve které jsou všechny tři soubory. Po kontrole klepni na **Vstoupit do osady**.
-
-## Co přináší vydání 0.30
-
-- Průvodce s obrázky, kontrola dat a import z jednoho ZIPu.
-- Přenos právě hrané osady mezi telefony přes **Menu → Uložené hry → Přenos**. Na cílovém telefonu vyber soubor .geck, potvrď ruční pozici a klepni na **Načíst**.
-- Při spuštění se na GitHubu ověří dostupnost novější verze. Úspěšná kontrola platí 12 hodin. V úvodní nabídce ji můžeš vypnout nebo použít **Ověřit vydání**. Hra při kontrole neposílá osadu ani herní data. GitHub při síťovém požadavku obdrží běžné údaje připojení, například IP adresu.
-
-## Aktualizace
-
-Pokud aplikace nabídne novější verzi, klepni na **Stáhnout** a zvol místo v telefonu. Po ověření souboru ho otevři a potvrď aktualizaci. Původní hru neodinstalovávej. Před aktualizací si můžeš osadu zálohovat. U verzí před 0.30 je nutné první aktualizaci stáhnout ručně.
-
-SHA-256 tohoto APK je `22c480ad9fbf44477050869358692fe38759123a32a53f4f7ee8cba9dfbac0a2`.
-
-Upravený engine vychází z [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce). [Licence a autoři](LICENCE.txt). Bezplatné nekomerční vydání.
+Jde o bezplatnou neoficiální úpravu Fallout 2 Community Edition s režimem správy osady a dotykovým ovládáním. Autorem původního enginu je alexbatalov s přispěvateli. Licence a oznámení o úpravách najdeš v aplikaci pod **Licence a autoři**.
