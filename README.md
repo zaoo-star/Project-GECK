@@ -14,7 +14,7 @@ Přecházíš z HTML 1.5.1 nebo z telefonu? Ve staré hře vyber **Menu → Ulo�
 
 ## Aplikace pro Android
 
-**[Stáhnout Project G.E.C.K. 0.30 pro Android](https://raw.githubusercontent.com/zaoo-star/Project-GECK/main/Project-GECK-0.30-mod.apk)**
+**[Stáhnout Project G.E.C.K. 2.0.1 pro Android](https://raw.githubusercontent.com/zaoo-star/Project-GECK/main/Project-GECK-2.0.1-mod.apk)**
 
 Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šířku, česky a bez připojení k internetu. Testovací verze pro Android 8 a novější na telefonech s ARM64. Potřebuješ vlastní instalaci Falloutu 2 na PC. APK neobsahuje původní herní data.
 
@@ -25,7 +25,12 @@ Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šíř
 3. Přenes složku do telefonu třeba do Dokumenty/Fallout2. Můžeš také přenést ZIP bez hesla s těmito soubory. Nech místo na kopii rozbalených dat.
 4. Klepni na **Vybrat složku hry** nebo **Načíst ZIP**. U složky vyber tu, ve které jsou všechny tři soubory. Po kontrole klepni na **Vstoupit do osady**.
 
-### Co přináší vydání 0.30
+### Co přináší vydání 2.0.1
+
+- Ve **Svět → Mapa světa** vyber cíl a klepni na **Osobně**. Označ jména nebo zvol **Všichni** a potvrď **Naplánovat výpravu**. Můžeš vybrat i pracující osadníky a celou skupinu přítomných dospělých.
+- Po návratu do osady nech běžet čas. Osadníci dokončí práci, donesou náklad, sejdou se ve středu osady, doplní výbavu a vyrazí. Přes **Svět → Shromáždění** můžeš plán upravit nebo zrušit.
+
+### Další funkce
 
 - Průvodce s obrázky, kontrola dat a import z jednoho ZIPu.
 - Přenos právě hrané osady mezi telefony přes **Menu → Uložené hry → Přenos**. Na cílovém telefonu vyber soubor .geck, potvrď ruční pozici a klepni na **Načíst**.
@@ -35,6 +40,6 @@ Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šíř
 
 Pokud aplikace nabídne novější verzi, klepni na **Stáhnout** a zvol místo v telefonu. Po ověření souboru ho otevři a potvrď aktualizaci. Původní hru neodinstalovávej. Před aktualizací si můžeš osadu zálohovat. U verzí před 0.30 je nutné první aktualizaci stáhnout ručně.
 
-SHA-256 tohoto APK je `22c480ad9fbf44477050869358692fe38759123a32a53f4f7ee8cba9dfbac0a2`.
+SHA-256 tohoto APK je `d7ae47d2f0b59d5437cf4cbe8325a61ba6f87aefd1149e5ce829027fb11764a0`.
 
 Upravený engine vychází z [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce). [Licence a autoři](LICENCE.txt). Bezplatné nekomerční vydání.
