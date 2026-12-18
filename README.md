@@ -14,7 +14,7 @@ Přecházíš z HTML 1.5.1 nebo z telefonu? Ve staré hře vyber **Menu → Ulo�
 
 ## Aplikace pro Android
 
-**[Stáhnout Project G.E.C.K. 2.0.1 pro Android](https://raw.githubusercontent.com/zaoo-star/Project-GECK/main/Project-GECK-2.0.1-mod.apk)**
+**[Stáhnout Project G.E.C.K. 2.0.2 pro Android](https://raw.githubusercontent.com/zaoo-star/Project-GECK/main/Project-GECK-2.0.2-mod.apk)**
 
 Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šířku, česky a bez připojení k internetu. Testovací verze pro Android 8 a novější na telefonech s ARM64. Potřebuješ vlastní instalaci Falloutu 2 na PC. APK neobsahuje původní herní data.
 
@@ -25,7 +25,12 @@ Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šíř
 3. Přenes složku do telefonu třeba do Dokumenty/Fallout2. Můžeš také přenést ZIP bez hesla s těmito soubory. Nech místo na kopii rozbalených dat.
 4. Klepni na **Vybrat složku hry** nebo **Načíst ZIP**. U složky vyber tu, ve které jsou všechny tři soubory. Po kontrole klepni na **Vstoupit do osady**.
 
-### Co přináší vydání 2.0.1
+### Co přináší vydání 2.0.2
+
+- Vlevo na hlavní mapě klepni na **Popisky** nad tlačítkem **Vrstvy**. Nad budovami se zobrazí názvy. Dalším klepnutím je skryješ.
+- Klepni na rozestavěnou stavbu a zapni **Prioritní stavba**. Stavitelé dokončí rozdělaný díl a při výběru další stavby dají přednost té označené. Prioritu můžeš stejným tlačítkem vypnout.
+
+### Výpravy od verze 2.0.1
 
 - Ve **Svět → Mapa světa** vyber cíl a klepni na **Osobně**. Označ jména nebo zvol **Všichni** a potvrď **Naplánovat výpravu**. Můžeš vybrat i pracující osadníky a celou skupinu přítomných dospělých.
 - Po návratu do osady nech běžet čas. Osadníci dokončí práci, donesou náklad, sejdou se ve středu osady, doplní výbavu a vyrazí. Přes **Svět → Shromáždění** můžeš plán upravit nebo zrušit.
