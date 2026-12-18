@@ -1,28 +1,21 @@
-# Project G.E.C.K.
+# Project G.E.C.K. pro prohlížeč
 
-Vytvoř si vlastní osadu v pustině. Začni se třemi lidmi, postav domy podle svých plánů, přiděl lidem práci a vyšli karavanu za obchodem.
-
-**[Stáhnout Project G.E.C.K. 0.30 pro Android](https://raw.githubusercontent.com/zaoo-star/Project-GECK/main/Project-GECK-0.30-mod.apk)**
-
-Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šířku, česky a bez připojení k internetu. Testovací verze pro Android 8 a novější na telefonech s ARM64. Potřebuješ vlastní instalaci Falloutu 2 na PC. APK neobsahuje původní herní data.
+[Stáhnout Project-GECK.html](https://github.com/zaoo-star/Project-GECK/raw/refs/heads/gh-pages/Project-GECK.html) · [Informace o aktuálním vydání](web-release.json)
 
 ## První spuštění
 
-1. Stáhni APK z odkazu výše a otevři ho v telefonu. Pokud tě Android požádá o povolení k instalaci z tohoto zdroje, ověř si původ souboru.
-2. Ze své čisté instalace Falloutu 2 na PC zkopíruj do jedné složky soubory `master.dat`, `critter.dat` a `patch000.dat`. Podsložka `data` je volitelná. Nepotřebuješ uložené pozice ani spouštěcí soubory z Windows.
-3. Přenes složku do telefonu třeba do Dokumenty/Fallout2. Můžeš také přenést ZIP bez hesla s těmito soubory. Nech místo na kopii rozbalených dat.
-4. Klepni na **Vybrat složku hry** nebo **Načíst ZIP**. U složky vyber tu, ve které jsou všechny tři soubory. Po kontrole klepni na **Vstoupit do osady**.
+1. Ulož si soubor **Project-GECK.html** a otevři ho v aktuálním Chromu. Pokud vidíš jen text, použij u [souboru na GitHubu](https://github.com/zaoo-star/Project-GECK/blob/gh-pages/Project-GECK.html) tlačítko pro stažení původního souboru.
+2. Vyber složku ze své instalace Falloutu 2 pro PC, tři archivy `master.dat`, `critter.dat`, `patch000.dat` nebo jeden ZIP bez hesla. Po kontrole můžeš nechat prohlížeč uložit místní kopii pro příště.
+3. Zvol **Spustit hru**. Pro větší mapu hraj na šířku. Na počítači funguje myš, kolečko, Esc pro návrat a F pro celou obrazovku.
 
-## Co přináší vydání 0.30
+## Když už máš osadu
 
-- Průvodce s obrázky, kontrola dat a import z jednoho ZIPu.
-- Přenos právě hrané osady mezi telefony přes **Menu → Uložené hry → Přenos**. Na cílovém telefonu vyber soubor .geck, potvrď ruční pozici a klepni na **Načíst**.
-- Při spuštění se na GitHubu ověří dostupnost novější verze. Úspěšná kontrola platí 12 hodin. V úvodní nabídce ji můžeš vypnout nebo použít **Ověřit vydání**. Hra při kontrole neposílá osadu ani herní data. GitHub při síťovém požadavku obdrží běžné údaje připojení, například IP adresu.
+Pokud přecházíš z HTML 1.5.1, z Androidu nebo z jiného prohlížeče, nejdřív ve staré hře vyber **Menu → Uložené hry → Přenos → Uložit do souboru**. V nové hře po ověření dat zvol **Načíst → Přenos → Načíst soubor**, vyber svou zálohu `.geck`, ulož ji do volné pozice a otevři tlačítkem **Načíst**. Starý soubor si nech, dokud přenos neověříš.
 
-## Aktualizace
+## Jak fungují aktualizace
 
-Pokud aplikace nabídne novější verzi, klepni na **Stáhnout** a zvol místo v telefonu. Po ověření souboru ho otevři a potvrď aktualizaci. Původní hru neodinstalovávej. Před aktualizací si můžeš osadu zálohovat. U verzí před 0.30 je nutné první aktualizaci stáhnout ručně.
+Otevírej stejný soubor ze stejného místa ve stejném profilu prohlížeče. Před hrou spouštěč kontroluje podepsané vydání na GitHubu. Pokud je k dispozici novější, ověří podpis a SHA-256, uloží aktualizaci do místního úložiště prohlížeče a spustí ji. Při výpadku spojení použije místní vydání. Stažený soubor na disku se nepřepisuje. V anonymním okně nebo při nedostatku místa nemusí prohlížeč zachovat kopii do příštího spuštění.
 
-SHA-256 tohoto APK je `22c480ad9fbf44477050869358692fe38759123a32a53f4f7ee8cba9dfbac0a2`.
+Kontrola posílá GitHubu běžný požadavek na informace o vydání a případně stáhne nový balíček. Osada a soubory Falloutu zůstávají v zařízení. Před smazáním dat prohlížeče nebo přesunem HTML si udělej zálohu.
 
-Upravený engine vychází z [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce). [Licence a autoři](LICENCE.txt). Bezplatné nekomerční vydání.
+Bezplatná neoficiální úprava [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce) pro nekomerční hraní. Původní herní data nejsou součástí vydání. Licence najdeš v souboru [LICENCE.txt](LICENCE.txt) a ve hře pod volbou **Autoři a licence**.
