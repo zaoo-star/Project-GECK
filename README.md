@@ -14,7 +14,7 @@ Přecházíš z HTML 1.5.1 nebo z telefonu? Ve staré hře vyber **Menu → Ulo�
 
 ## Aplikace pro Android
 
-**[Stáhnout Project G.E.C.K. 2.0.2 pro Android](https://raw.githubusercontent.com/zaoo-star/Project-GECK/main/Project-GECK-2.0.2-mod.apk)**
+**[Stáhnout Project G.E.C.K. 2.0.3 pro Android](https://raw.githubusercontent.com/zaoo-star/Project-GECK/main/Project-GECK-2.0.3-mod.apk)**
 
 Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šířku, česky a bez připojení k internetu. Testovací verze pro Android 8 a novější na telefonech s ARM64. Potřebuješ vlastní instalaci Falloutu 2 na PC. APK neobsahuje původní herní data.
 
@@ -25,7 +25,16 @@ Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šíř
 3. Přenes složku do telefonu třeba do Dokumenty/Fallout2. Můžeš také přenést ZIP bez hesla s těmito soubory. Nech místo na kopii rozbalených dat.
 4. Klepni na **Vybrat složku hry** nebo **Načíst ZIP**. U složky vyber tu, ve které jsou všechny tři soubory. Po kontrole klepni na **Vstoupit do osady**.
 
-### Co přináší vydání 2.0.2
+### Co přináší vydání 2.0.3
+
+- Na začátku najdeš tři osadníky vedle sebe pod **Upravit postavy**. Při tvorbě můžeš použít **Navrhnout → Uložit postavu**. Dovednosti hotové postavy zobrazíš rovnou v **Lidé → Dovednosti**.
+- V **Architekt → Bydlení** nakreslíš novou místnost tahem. Když se na mapě překrývá více plánů, nahoře vybereš konkrétní díl. Plot vlastní ohrady tě zavede do její správy.
+- Pokud je cesta k dílu zavřená, stavitel mezitím zkusí jinou práci. Změnu priority zohlední i u předem rezervovaných dílů. Před odchodem na výpravu dokončí aktuální díl.
+- Osadníci se při cestě k přidělené posteli pokusí obejít překážky. Oblečení už nemění rychlost chůze a půjčená sekera ani krumpáč nepřevlékají osadníka do zbroje.
+- V **Pip-Boy → Nábor** jsou vidět potřebné zásoby a výsledek přijetí. Servisní robot vyžaduje 25 víček, 3 elektroniky a volný výkon na okruhu **Nemocnice a robot**.
+- Zadávání názvu na celé obrazovce má vlastní dialog. Web umožňuje obnovit starší kopii osady a chrání automatickou pozici při změně verze.
+
+### Popisky a stavby od verze 2.0.2
 
 - Vlevo na hlavní mapě klepni na **Popisky** nad tlačítkem **Vrstvy**. Nad budovami se zobrazí názvy. Dalším klepnutím je skryješ.
 - Klepni na rozestavěnou stavbu a zapni **Prioritní stavba**. Stavitelé dokončí rozdělaný díl a při výběru další stavby dají přednost té označené. Prioritu můžeš stejným tlačítkem vypnout.
@@ -45,6 +54,6 @@ Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šíř
 
 Pokud aplikace nabídne novější verzi, klepni na **Stáhnout** a zvol místo v telefonu. Po ověření souboru ho otevři a potvrď aktualizaci. Původní hru neodinstalovávej. Před aktualizací si můžeš osadu zálohovat. U verzí před 0.30 je nutné první aktualizaci stáhnout ručně.
 
-SHA-256 tohoto APK je `d7ae47d2f0b59d5437cf4cbe8325a61ba6f87aefd1149e5ce829027fb11764a0`.
+SHA-256 tohoto APK je `d6ab61e46d15181618191ad4f70e7a796bf3bc1b7d6782524f38dc159846a63a`.
 
 Upravený engine vychází z [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce). [Licence a autoři](LICENCE.txt). Bezplatné nekomerční vydání.
