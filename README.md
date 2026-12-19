@@ -12,6 +12,12 @@
 
 Pokud přecházíš z HTML 1.5.1, z Androidu nebo z jiného prohlížeče, nejdřív ve staré hře vyber **Menu → Uložené hry → Přenos → Uložit do souboru**. V nové hře po ověření dat zvol **Načíst → Přenos → Načíst soubor**, vyber svou zálohu `.geck`, ulož ji do volné pozice a otevři tlačítkem **Načíst**. Starý soubor si nech, dokud přenos neověříš.
 
+## Obnovení osady od verze 2.0.3
+
+Pokud se na úvodní stránce objeví **Obnovit osadu**, otevři seznam kopií. Porovnej název, den a počet obyvatel. Nejdřív si ulož potřebné kopie přes **Stáhnout .geck**, potom u správné pozice klikni na **Použít tuto pozici**. Pokud více karet nabízí odlišné verze osady, pokračuj pouze v jedné z nich.
+
+Když starší stažené HTML spustí novou verzi pouze pro aktuální sezení, vyexportuj si osadu ještě před zavřením. Pro hraní offline si po záloze stáhni aktuální HTML. Původní soubor na disku se sám nezmění.
+
 ## Jak fungují aktualizace
 
 Otevírej stejný soubor ze stejného místa ve stejném profilu prohlížeče. Před hrou spouštěč kontroluje podepsané vydání na GitHubu. Pokud je k dispozici novější, ověří podpis a SHA-256, uloží aktualizaci do místního úložiště prohlížeče a spustí ji. Při výpadku spojení použije místní vydání. Stažený soubor na disku se nepřepisuje. V anonymním okně nebo při nedostatku místa nemusí prohlížeč zachovat kopii do příštího spuštění.
