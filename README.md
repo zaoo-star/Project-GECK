@@ -12,7 +12,18 @@
 
 Pokud přecházíš z HTML 1.5.1, z Androidu nebo z jiného prohlížeče, nejdřív ve staré hře vyber **Menu → Uložené hry → Přenos → Uložit do souboru**. V nové hře po ověření dat zvol **Načíst → Přenos → Načíst soubor**, vyber svou zálohu `.geck`, ulož ji do volné pozice a otevři tlačítkem **Načíst**. Starý soubor si nech, dokud přenos neověříš.
 
-Verze 2.0.5 načte starší osadu včetně zásilek u plného skladu. Pro případ návratu si před aktualizací uschovej zálohu přes **Menu → Uložené hry → Přenos → Uložit do souboru**. Pozici nově uloženou v 2.0.5 už verze 2.0.4 neotevře.
+Verze 2.0.7 načte starší osadu včetně rozehrané výpravy a zásob čekajících u plného skladu. Pro případ návratu si před aktualizací uschovej zálohu přes **Menu → Uložené hry → Přenos → Uložit do souboru**. Pozici nově uloženou v 2.0.7 už verze 2.0.6 neotevře.
+
+## Sudy a sběr ve verzi 2.0.7
+
+- Klepni na sud s vodou, zvol osadníka a dej **Rozebrat sud**. Získáš vodu a jeden kus šrotu. Přebytek počká u skladu. Klepnutím na prázdný sud zadáš sběr jednoho kusu šrotu. Druhým klepnutím ho můžeš zrušit.
+- V **Architektovi → Těžba a sběr** označ plochu. Volba **Sudy** zahrnuje plné i prázdné sudy. Přes **Vše** zadáš i sběr drobných předmětů. Kamení je mezi balvany, světla pod elektronikou. Keře dají dřevo, seno a plevel krmivo.
+- Při výpravě klepni na kryt se žlutou tečkou. Dojdi na sousední pole a zvol **Rozebrat**. V boji to stojí 2 AB. Pole se uvolní a kryt už nechrání před střelbou. Materiál zabírá místo v batohu. Do skladu ho doručíš po návratu. Při ústupu o něj přijdeš.
+
+## Karty osadníků a nábytek ve verzi 2.0.6
+
+- V **Pip-Boy → Lidé** klepni na portrét nebo jméno. Šipkami vedle portrétu přejdeš k dalším lidem. Levé červené tlačítko tě vrátí na seznam, pravé na mapu.
+- Na kartě budovy otevři **Nábytek**. V domě s více pokoji nejprve vyber místnost šipkami pod plánkem. Podle jejího účelu se změní nabídka vybavení.
 
 ## Práce, lidé a nábor ve verzi 2.0.5
 
