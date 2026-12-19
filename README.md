@@ -14,7 +14,7 @@ Přecházíš z HTML 1.5.1 nebo z telefonu? Ve staré hře vyber **Menu → Ulo�
 
 ## Aplikace pro Android
 
-**[Stáhnout Project G.E.C.K. 2.0.3 pro Android](https://raw.githubusercontent.com/zaoo-star/Project-GECK/main/Project-GECK-2.0.3-mod.apk)**
+**[Stáhnout Project G.E.C.K. 2.0.4 pro Android](https://raw.githubusercontent.com/zaoo-star/Project-GECK/main/Project-GECK-2.0.4-mod.apk)**
 
 Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šířku, česky a bez připojení k internetu. Testovací verze pro Android 8 a novější na telefonech s ARM64. Potřebuješ vlastní instalaci Falloutu 2 na PC. APK neobsahuje původní herní data.
 
@@ -25,7 +25,23 @@ Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šíř
 3. Přenes složku do telefonu třeba do Dokumenty/Fallout2. Můžeš také přenést ZIP bez hesla s těmito soubory. Nech místo na kopii rozbalených dat.
 4. Klepni na **Vybrat složku hry** nebo **Načíst ZIP**. U složky vyber tu, ve které jsou všechny tři soubory. Po kontrole klepni na **Vstoupit do osady**.
 
-### Co přináší vydání 2.0.3
+### Co přináší vydání 2.0.4
+
+- Klepni na náboráře nebo na nápis **Nábor** nad ním. Obojí funguje i při oddálení mapy.
+- Pokud se do skladu vejde jen část dodávky, zbytek uvidíš ve skladu pod označením **Čeká**. Po uvolnění místa ho osada uloží sama. Platí to i pro věci z batohu po úmrtí nebo odchodu a vrácený materiál ze zrušené stavby. Když se z běžného sběru nevejde vůbec nic, zdroj zůstane na místě.
+- Při výpadku proudu robot přeruší práci a podrží náklad. Zapni okruh **Nemocnice a robot** v rozvaděči. Robota můžeš na výpravu vybrat i při výpadku. Skupina s odchodem počká na proud. Po odchodu má robot vlastní napájení a nepotřebuje příděly jídla ani vody.
+- Na kartě poškozeného robota vyber **Opravit**. Jedna oprava stojí jednu součástku. Výsledek závisí na dovednosti **Opravy**. Na výpravu si součástku přibal.
+- U robota, ghúla a supermutanta je jasně označený pevný vzhled. Deník lépe popisuje příchody, odchody, úmrtí a chybějící příděly.
+- Při tvorbě postavy vidíš účinek zvolených vlastností. Dovednost začínající na nule se zlepší už po prvním zaplaceném bodu.
+- Stěhování platí i ve spánku. Rozdělané vyklízení se po načtení dokončí před výpravou. Po odchodu pracovníka může místo převzít někdo jiný.
+- Při zrušení nedokončené výroby se vrátí materiál. U odchovu telat zůstává spotřebované krmivo a voda započítané do kondice stáda. U prodeje brahmína se předem ověří místo na všechna víčka.
+- Jiný nábytek můžeš na obsazené místo dát po přesunu nebo rozebrání původního kusu. Skladové zóny hlídají i naplánované přesuny. Lišta obyvatel nechává volné tlačítko **Popisky**.
+- Na výpravě ve třech má první člen kudy projít. Ústup z rozehraného přepadení má stejné následky jako pokus o útěk. Výhled mezi dvěma poli je v obou směrech stejný. Při obraně lze požádat spojence o pomoc i v pozdních kolech.
+- Ruční ošetření zastaví krvácení i při plném zdraví. Robot se po obraně neunaví a po zničení uvolní odběr elektřiny.
+
+Osadu ze starší verze načteš přímo. Pro případ návratu si před aktualizací uschovej zálohu přes **Menu → Uložené hry → Přenos → Uložit do souboru**. Pozici nově uloženou v 2.0.4 už verze 2.0.3 neotevře.
+
+### Změny ve verzi 2.0.3
 
 - Na začátku najdeš tři osadníky vedle sebe pod **Upravit postavy**. Při tvorbě můžeš použít **Navrhnout → Uložit postavu**. Dovednosti hotové postavy zobrazíš rovnou v **Lidé → Dovednosti**.
 - V **Architekt → Bydlení** nakreslíš novou místnost tahem. Když se na mapě překrývá více plánů, nahoře vybereš konkrétní díl. Plot vlastní ohrady tě zavede do její správy.
@@ -54,6 +70,6 @@ Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šíř
 
 Pokud aplikace nabídne novější verzi, klepni na **Stáhnout** a zvol místo v telefonu. Po ověření souboru ho otevři a potvrď aktualizaci. Původní hru neodinstalovávej. Před aktualizací si můžeš osadu zálohovat. U verzí před 0.30 je nutné první aktualizaci stáhnout ručně.
 
-SHA-256 tohoto APK je `d6ab61e46d15181618191ad4f70e7a796bf3bc1b7d6782524f38dc159846a63a`.
+SHA-256 tohoto APK je `ff10e2952e3c140050674390f521e00c339cfb13897f2b24fcdeea89fa259e2f`.
 
 Upravený engine vychází z [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce). [Licence a autoři](LICENCE.txt). Bezplatné nekomerční vydání.
