@@ -12,6 +12,8 @@
 
 Pokud přecházíš z HTML 1.5.1, z Androidu nebo z jiného prohlížeče, nejdřív ve staré hře vyber **Menu → Uložené hry → Přenos → Uložit do souboru**. V nové hře po ověření dat zvol **Načíst → Přenos → Načíst soubor**, vyber svou zálohu `.geck`, ulož ji do volné pozice a otevři tlačítkem **Načíst**. Starý soubor si nech, dokud přenos neověříš.
 
+Verze 2.0.4 načte starší osadu a nově ukládá i zásilky čekající u plného skladu. Pro případ návratu si před aktualizací schovej vlastní zálohu `.geck`. Nové pozice z verze 2.0.4 už verze 2.0.3 neotevře.
+
 ## Obnovení osady od verze 2.0.3
 
 Pokud se na úvodní stránce objeví **Obnovit osadu**, otevři seznam kopií. Porovnej název, den a počet obyvatel. Nejdřív si ulož potřebné kopie přes **Stáhnout .geck**, potom u správné pozice klikni na **Použít tuto pozici**. Pokud více karet nabízí odlišné verze osady, pokračuj pouze v jedné z nich.
