@@ -14,7 +14,7 @@ Přecházíš z HTML 1.5.1 nebo z telefonu? Ve staré hře vyber **Menu → Ulo�
 
 ## Aplikace pro Android
 
-**[Stáhnout Project G.E.C.K. 2.0.4 pro Android](https://raw.githubusercontent.com/zaoo-star/Project-GECK/main/Project-GECK-2.0.4-mod.apk)**
+**[Stáhnout Project G.E.C.K. 2.0.5 pro Android](https://raw.githubusercontent.com/zaoo-star/Project-GECK/main/Project-GECK-2.0.5-mod.apk)**
 
 Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šířku, česky a bez připojení k internetu. Testovací verze pro Android 8 a novější na telefonech s ARM64. Potřebuješ vlastní instalaci Falloutu 2 na PC. APK neobsahuje původní herní data.
 
@@ -25,7 +25,19 @@ Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šíř
 3. Přenes složku do telefonu třeba do Dokumenty/Fallout2. Můžeš také přenést ZIP bez hesla s těmito soubory. Nech místo na kopii rozbalených dat.
 4. Klepni na **Vybrat složku hry** nebo **Načíst ZIP**. U složky vyber tu, ve které jsou všechny tři soubory. Po kontrole klepni na **Vstoupit do osady**.
 
-### Co přináší vydání 2.0.4
+### Práce, lidé a nábor ve verzi 2.0.5
+
+- Spodní lišta má osm tlačítek. V **Práce a rozvrh** uvidíš priority. Tlačítkem **Rozvrh** vlevo nahoře přepni na hodiny. Přes **Priority** se vrátíš na stejnou stránku se seznamem osadníků.
+- Ve sloupci **Strážný** klepni u vybraného osadníka na **Ne**. Po zapnutí uvidíš **Ano**. Hlídku může držet víc lidí současně. Osadník nejprve doručí nesený náklad a hlídku přizpůsobí rozvrhu. Po vypnutí se vrátí ke svým prioritám.
+- Přes **Pip-Boy → Lidé** otevřeš karty osadníků, dovednosti a zvířata. Tlačítko najdeš vlevo nad Úkoly.
+- Do nové osady přijde náborář **2. den ve 14:00** a zůstane do 22:00. Pak se vrací na jednu směnu v náhodných rozestupech 4 až 8 herních dní. Pokud zrovna probíhá nájezd, čeká tě jiné rozhodnutí nebo jsou všichni pryč, návštěva se odloží.
+- Placený nábor a sestavení robota fungují jen při návštěvě. Mezitím v **Pip-Boy → Nábor** uvidíš ceny, požadavky a karty přijatých specialistů.
+- Od 3. dne může u brány požádat o přijetí i člověk, ghúl nebo supermutant. Hra počká na tvé rozhodnutí. Uvidíš jméno, schopnost, počet volných lůžek a zásoby. Přijetí stojí **2 jídla**, odmítnutí je zdarma. Bez postele může příchozí přespat v táboře za cenu horší nálady.
+- Pokud už v osadě náboráře máš, zůstane do konce směny. Termíny dalších návštěv se ukládají s osadou.
+
+Verze 2.0.5 načte starší osadu včetně zásilek u plného skladu. Pro případ návratu si před aktualizací uschovej zálohu přes **Menu → Uložené hry → Přenos → Uložit do souboru**. Pozici nově uloženou v 2.0.5 už verze 2.0.4 neotevře.
+
+### Změny ve verzi 2.0.4
 
 - Klepni na náboráře nebo na nápis **Nábor** nad ním. Obojí funguje i při oddálení mapy.
 - Pokud se do skladu vejde jen část dodávky, zbytek uvidíš ve skladu pod označením **Čeká**. Po uvolnění místa ho osada uloží sama. Platí to i pro věci z batohu po úmrtí nebo odchodu a vrácený materiál ze zrušené stavby. Když se z běžného sběru nevejde vůbec nic, zdroj zůstane na místě.
@@ -39,11 +51,9 @@ Bezplatná neoficiální úprava Fallout 2 Community Edition. Hraje se na šíř
 - Na výpravě ve třech má první člen kudy projít. Ústup z rozehraného přepadení má stejné následky jako pokus o útěk. Výhled mezi dvěma poli je v obou směrech stejný. Při obraně lze požádat spojence o pomoc i v pozdních kolech.
 - Ruční ošetření zastaví krvácení i při plném zdraví. Robot se po obraně neunaví a po zničení uvolní odběr elektřiny.
 
-Osadu ze starší verze načteš přímo. Pro případ návratu si před aktualizací uschovej zálohu přes **Menu → Uložené hry → Přenos → Uložit do souboru**. Pozici nově uloženou v 2.0.4 už verze 2.0.3 neotevře.
-
 ### Změny ve verzi 2.0.3
 
-- Na začátku najdeš tři osadníky vedle sebe pod **Upravit postavy**. Při tvorbě můžeš použít **Navrhnout → Uložit postavu**. Dovednosti hotové postavy zobrazíš rovnou v **Lidé → Dovednosti**.
+- Na začátku najdeš tři osadníky vedle sebe pod **Upravit postavy**. Při tvorbě můžeš použít **Navrhnout → Uložit postavu**. Dovednosti hotové postavy zobrazíš rovnou v **Pip-Boy → Lidé → Dovednosti**.
 - V **Architekt → Bydlení** nakreslíš novou místnost tahem. Když se na mapě překrývá více plánů, nahoře vybereš konkrétní díl. Plot vlastní ohrady tě zavede do její správy.
 - Pokud je cesta k dílu zavřená, stavitel mezitím zkusí jinou práci. Změnu priority zohlední i u předem rezervovaných dílů. Před odchodem na výpravu dokončí aktuální díl.
 - Osadníci se při cestě k přidělené posteli pokusí obejít překážky. Oblečení už nemění rychlost chůze a půjčená sekera ani krumpáč nepřevlékají osadníka do zbroje.
@@ -70,6 +80,6 @@ Osadu ze starší verze načteš přímo. Pro případ návratu si před aktuali
 
 Pokud aplikace nabídne novější verzi, klepni na **Stáhnout** a zvol místo v telefonu. Po ověření souboru ho otevři a potvrď aktualizaci. Původní hru neodinstalovávej. Před aktualizací si můžeš osadu zálohovat. U verzí před 0.30 je nutné první aktualizaci stáhnout ručně.
 
-SHA-256 tohoto APK je `ff10e2952e3c140050674390f521e00c339cfb13897f2b24fcdeea89fa259e2f`.
+SHA-256 tohoto APK je `3cc58e8602b900a494f4e399e39a11ab87f525f09fe1635b0931ff929cf572bb`.
 
 Upravený engine vychází z [Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce). [Licence a autoři](LICENCE.txt). Bezplatné nekomerční vydání.
