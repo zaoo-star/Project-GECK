@@ -12,7 +12,17 @@
 
 Pokud přecházíš z HTML 1.5.1, z Androidu nebo z jiného prohlížeče, nejdřív ve staré hře vyber **Menu → Uložené hry → Přenos → Uložit do souboru**. V nové hře po ověření dat zvol **Načíst → Přenos → Načíst soubor**, vyber svou zálohu `.geck`, ulož ji do volné pozice a otevři tlačítkem **Načíst**. Starý soubor si nech, dokud přenos neověříš.
 
-Verze 2.0.4 načte starší osadu a nově ukládá i zásilky čekající u plného skladu. Pro případ návratu si před aktualizací schovej vlastní zálohu `.geck`. Nové pozice z verze 2.0.4 už verze 2.0.3 neotevře.
+Verze 2.0.5 načte starší osadu včetně zásilek u plného skladu. Pro případ návratu si před aktualizací uschovej zálohu přes **Menu → Uložené hry → Přenos → Uložit do souboru**. Pozici nově uloženou v 2.0.5 už verze 2.0.4 neotevře.
+
+## Práce, lidé a nábor ve verzi 2.0.5
+
+- Spodní lišta má osm tlačítek. V **Práce a rozvrh** uvidíš priority. Tlačítkem **Rozvrh** vlevo nahoře přepni na hodiny. Přes **Priority** se vrátíš na stejnou stránku se seznamem osadníků.
+- Ve sloupci **Strážný** klepni u vybraného osadníka na **Ne**. Po zapnutí uvidíš **Ano**. Hlídku může držet víc lidí současně. Osadník nejprve doručí nesený náklad a hlídku přizpůsobí rozvrhu. Po vypnutí se vrátí ke svým prioritám.
+- Přes **Pip-Boy → Lidé** otevřeš karty osadníků, dovednosti a zvířata. Tlačítko najdeš vlevo nad Úkoly.
+- Do nové osady přijde náborář **2. den ve 14:00** a zůstane do 22:00. Pak se vrací na jednu směnu v náhodných rozestupech 4 až 8 herních dní. Pokud zrovna probíhá nájezd, čeká tě jiné rozhodnutí nebo jsou všichni pryč, návštěva se odloží.
+- Placený nábor a sestavení robota fungují jen při návštěvě. Mezitím v **Pip-Boy → Nábor** uvidíš ceny, požadavky a karty přijatých specialistů.
+- Od 3. dne může u brány požádat o přijetí i člověk, ghúl nebo supermutant. Hra počká na tvé rozhodnutí. Uvidíš jméno, schopnost, počet volných lůžek a zásoby. Přijetí stojí **2 jídla**, odmítnutí je zdarma. Bez postele může příchozí přespat v táboře za cenu horší nálady.
+- Pokud už v osadě náboráře máš, zůstane do konce směny. Termíny dalších návštěv se ukládají s osadou.
 
 ## Obnovení osady od verze 2.0.3
 
