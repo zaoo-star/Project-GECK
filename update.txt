@@ -1,5 +1,5 @@
 GECK-UPDATE-1
 cz.osada.personal
-139
-2.9.6
-8baa77eeea3df4baeddb4cde65369dcb6a43095353fc4a72d6a358844a1bbc75
+140
+2.9.7
+18d04241753c78fc9becda82afb226d258ddec788fee8515c5fc85e0971b2a28
