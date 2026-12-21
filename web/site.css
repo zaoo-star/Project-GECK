@@ -25,12 +25,12 @@ nav{height:100%;gap:clamp(26px,3.2vw,64px)}
 nav a{height:100%;display:grid;place-items:center;position:relative;color:#d4d0c6;transition:color .2s}
 nav a::after{content:"";height:3px;position:absolute;bottom:-1px;left:0;right:0;background:var(--gold);opacity:0}
 nav a[aria-current]::after{opacity:1}
-nav a:is(:hover,[aria-current]),.langs button:is(:hover,[aria-pressed=true]),.scroll:hover,footer a:hover,.square:hover,summary:hover{color:var(--gold)}
+nav a:is(:hover,[aria-current]),.langs a:is(:hover,[aria-current=true]),.scroll:hover,footer a:hover,.square:hover,summary:hover{color:var(--gold)}
 .langs{color:#c7c3b9}
 .langs .icon{width:20px;margin-right:8px;stroke-width:1.5}
-.langs button{position:relative;letter-spacing:.7px;height:44px;padding-inline:12px}
-.langs button:last-child{padding-right:0}
-.langs button+button::before{content:"";width:1px;height:13px;position:absolute;left:0;top:16px;transform:skewX(-13deg);background:#55544e}
+.langs a{display:flex;align-items:center;position:relative;letter-spacing:.7px;height:44px;padding-inline:12px}
+.langs a:last-child{padding-right:0}
+.langs a+a::before{content:"";width:1px;height:13px;position:absolute;left:0;top:16px;transform:skewX(-13deg);background:#55544e}
 #menu{display:none}
 .hero{isolation:isolate;position:relative;background:#171711;box-shadow:0 8px 26px #0001}
 .hero::before,.hero::after{content:"";position:absolute;inset:0;z-index:-1}
@@ -173,7 +173,7 @@ h3{font-size:28px}
   .brand{font-size:18px;gap:8px}
   .brand img{width:34px}
   .langs .icon{display:none}
-  .langs button{padding-inline:10px;font-size:16px}
+  .langs a{padding-inline:10px;font-size:16px}
   #menu{width:38px;margin-right:-6px}
   .hero::before{height:clamp(345px,78vw,460px);background-position:87% 45%}
   .hero::after{background:linear-gradient(0deg,#10110f 0%,#10110ff5 10%,#10110f94 33%,transparent 57%) 0 0/100% clamp(345px,78vw,460px) no-repeat, linear-gradient(0deg,#10110f,#10110f) 0 100%/100% calc(100% - clamp(345px,78vw,460px) + 1px) no-repeat}
@@ -223,7 +223,7 @@ h3{font-size:28px}
 @media(max-width:380px){
   :root{--gutter:4.5vw}
   .bar{gap:3px}
-  .langs button{padding-inline:8px;font-size:15px}
+  .langs a{padding-inline:8px;font-size:15px}
   .copy p{font-size:16px}
   .actions a,.actions .primary{font-size:17px;gap:7px;padding:0 8px}
   .cardTitle{font-size:21px}

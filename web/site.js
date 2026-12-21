@@ -4,11 +4,15 @@
   const all = sel => Array.from(document.querySelectorAll(sel));
   const isGate = !!$('.gate');
   const storageKey = 'projectgeck.site.language';
-  const locale = new URLSearchParams(location.search).get('lang');
+  const paths = {cs:'/cz/', pl:'/pl/', en:'/en/'};
+  const regions = {cs:'cs_CZ', pl:'pl_PL', en:'en_US'};
+  const requested = new URLSearchParams(location.search).get('lang');
+  const locale = requested === 'cz' ? 'cs' : requested === 'eng' ? 'en' : requested;
+  const fromPath = () => Object.keys(paths).find(k => location.pathname.startsWith(paths[k]));
   let saved;
   try { saved = localStorage.getItem(storageKey); } catch {}
   const supported = lang => Object.hasOwn(languages, lang);
-  const initial = supported(locale) ? locale : supported(saved) ? saved : 'cs';
+  const initial = supported(locale) ? locale : fromPath() || (supported(saved) ? saved : 'cs');
   const text = (base, key) => key.split('.').reduce((value,k) => value[k], base);
   let t;
   function setLanguage(lang) {
@@ -18,25 +22,30 @@
     $('meta[name=description]').content = isGate ? t.lockBody : t.lead;
     all('[data-text]').forEach(node => node.textContent = text(t, node.dataset.text));
     all('[data-name]').forEach(node => node.setAttribute('aria-label', text(t, node.dataset.name)));
-    all('[data-lang]').forEach(node => node.setAttribute('aria-pressed', node.dataset.lang === lang));
-    const query = lang === 'cs' ? '' : '?lang=' + lang;
-    all('a[href^="./"]').forEach(node => {
-      if (!node.dataset.path) node.dataset.path = node.getAttribute('href');
-      const [path, anchor] = node.dataset.path.split('#');
-      node.setAttribute('href', path + query + (anchor ? '#' + anchor : ''));
-    });
+    all('[data-lang]').forEach(node => node.setAttribute('aria-current', node.dataset.lang === lang));
+    all('[data-home]').forEach(node => { node.href = paths[lang] + node.hash; });
     if (!isGate) {
+      $('meta[property="og:description"]').content = t.lead;
+      $('meta[property="og:locale"]').content = regions[lang];
+      $('link[rel="canonical"]').href = $('meta[property="og:url"]').content = 'https://projectgeck.cz'+paths[lang];
+      $('#play').href = '/Project-GECK.html?lang='+lang;
       $('#play').title = t.lockTitle;
       soundState();
     }
   }
-  all('[data-lang]').forEach(link => link.addEventListener('click', () => {
+  all('[data-lang]').forEach(link => link.addEventListener('click', event => {
+    if(event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    event.preventDefault();
     const lang = link.dataset.lang;
     setLanguage(lang);
     try { localStorage.setItem(storageKey, lang); } catch {}
     try {
       const current = new URL(location.href);
-      current.searchParams.set('lang', lang);
+      if (isGate) current.searchParams.set('lang', lang);
+      else {
+        current.pathname = paths[lang];
+        current.searchParams.delete('lang');
+      }
       history.replaceState(null, '', current);
     } catch {}
   }));
@@ -77,7 +86,7 @@
     section();
     let value;
     try { value = localStorage.getItem(storageKey); } catch {}
-    if (supported(value) && !new URLSearchParams(location.search).has('lang')) setLanguage(value);
+    if (supported(value) && !fromPath() && !new URLSearchParams(location.search).has('lang')) setLanguage(value);
   });
   section();
   const dialog = $('dialog');
@@ -90,7 +99,7 @@
     const media = document.createElement(isShot ? 'img' : 'div');
     if (isShot) {
       media.alt = list[index];
-      media.src = 'web/shot'+index+'.webp';
+      media.src = '/web/shot'+index+'.webp';
     } else {
       media.className = 'art a'+index;
     }
