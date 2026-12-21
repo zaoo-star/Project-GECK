@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'">
   <meta name="theme-color" content="#111210">
   <title>Project G.E.C.K.</title>
   <meta name="description" content="Build a settlement in the wasteland. Assign jobs, lead expeditions and defend your home in turn-based combat.">
@@ -16,9 +17,9 @@
   <link rel="alternate" hreflang="x-default" href="https://projectgeck.cz/">
   <link rel="icon" href="/web/gear.svg">
   <link rel="preload" href="/web/valley.webp" as="image">
-  <link rel="stylesheet" href="/web/site.css?v=2">
-  <script defer src="/web/languages.js"></script>
-  <script defer src="/web/site.js?v=2"></script>
+  <link rel="stylesheet" href="/web/site.css?v=3">
+  <script defer src="/web/languages.js?v=3"></script>
+  <script defer src="/web/site.js?v=3"></script>
   <noscript><style>#sound,#menu,.scroll,.cardTitle .icon:last-child,.shot .icon{display:none}.card,.shot{cursor:default}</style></noscript>
 </head>
 <body id="home">
@@ -31,10 +32,10 @@
         <h1><img src="/web/title.svg" width="600" height="196" alt="Project G.E.C.K."></h1>
         <p data-text="lead">Build a settlement in the wasteland. Assign jobs, lead expeditions and defend your home in turn-based combat.</p>
         <div class="actions">
-          <a class="primary" id="play" href="/Project-GECK.html?lang=en" aria-describedby="state"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="1.8" fill="currentColor" stroke="none"/><path stroke-width="2.6" d="M7 10V7a5 5 0 0 1 10 0v3"/><path d="M12 15v2" stroke="var(--key,#efb64d)" stroke-width="2.5"/></svg><span data-text="play">Play</span></a>
+          <button class="primary" id="play" type="button" disabled aria-describedby="state"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="1.8" fill="currentColor" stroke="none"/><path stroke-width="2.6" d="M7 10V7a5 5 0 0 1 10 0v3"/><path d="M12 15v2" stroke="var(--key,#efb64d)" stroke-width="2.5"/></svg><span data-text="play">Play</span></button>
           <a class="secondary" id="preview" href="#gallery" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1.4"/><circle cx="8.5" cy="9.5" r="1.7"/><path d="m3.7 18 5-5 3.2 3 4.7-5 4.4 4.5"/></svg><span data-text="preview">Screenshots</span></a>
-          <span id="state" class="sr" data-text="lockTitle">The game is locked for now</span>
-        </div>
+          </div>
+        <div class="fan-note"><strong data-text="tag">Unofficial fan mod for Fallout 2</strong><span id="state" data-text="lockTitle">Playing and downloading the game are currently unavailable on this site.</span></div>
       </div>
       <button id="sound" aria-pressed="false"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13 1 5 5m0-5-5 5"/></svg><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span data-text="music">Music</span><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></button>
       <audio id="audio" preload="none" src="/web/dry-well.mp3" loop></audio>
@@ -98,13 +99,14 @@
   </section>
   <section class="wrap block" id="faq">
     <div class="heading"><i aria-hidden="true"></i><h2 data-text="faqHeading">Frequently asked questions</h2></div>
-    <details><summary><span data-text="faq.0.0">When can I play?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></svg></summary><p data-text="faq.0.1">Browser access is locked for now. Once it opens, the Play button will take you straight to the game.</p></details>
-<details><summary><span data-text="faq.1.0">What will I need?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></svg></summary><p data-text="faq.1.1">An up-to-date version of Chrome and your own copy of Fallout 2 for PC. You can select your game folder, the three files master.dat, critter.dat and patch000.dat, or an unprotected ZIP archive. Original game data is not included.</p></details>
-<details><summary><span data-text="faq.2.0">Which languages are supported?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></svg></summary><p data-text="faq.2.1">Both the game and this site support Czech, Polish and English. Choose your game language independently when you launch it.</p></details>
-<details><summary><span data-text="faq.3.0">Where is my settlement saved?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></svg></summary><p data-text="faq.3.1">Game files and saves stay on your device. Before switching browsers or clearing site data, export a .geck backup from the game menu. Use the save transfer option to load it on another device.</p></details>
+    <details><summary><span data-text="faq.0.0">When can I play?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></svg></summary><p data-text="faq.0.1">Playing and downloading the game are currently unavailable on this site.</p></details>
+<details><summary><span data-text="faq.1.0">Is this an official Fallout game?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></svg></summary><p data-text="faq.1.1">Project G.E.C.K. is a free, unofficial fan mod based on Fallout 2 Community Edition. It requires your own copy of Fallout 2 for PC. This project is not affiliated with, endorsed by or approved by Bethesda Softworks or ZeniMax Media. All rights to the original content and trademarks belong to their respective owners.</p></details>
+<details><summary><span data-text="faq.2.0">What will I need?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></svg></summary><p data-text="faq.2.1">An up-to-date version of Chrome and your own copy of Fallout 2 for PC. You can select your game folder, the three files master.dat, critter.dat and patch000.dat, or an unprotected ZIP archive. Original game data is not included.</p></details>
+<details><summary><span data-text="faq.3.0">Which languages are supported?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></svg></summary><p data-text="faq.3.1">Both the game and this site support Czech, Polish and English. Choose your game language independently when you launch it.</p></details>
+<details><summary><span data-text="faq.4.0">Where is my settlement saved?</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></svg></summary><p data-text="faq.4.1">Game files and saves stay on your device. Before switching browsers or clearing site data, export a .geck backup from the game menu. Use the save transfer option to load it on another device.</p></details>
   </section>
 </main>
-<footer><div class="wrap"><div><strong>Project G.E.C.K.</strong> <span data-text="legal">A free, unofficial modification of Fallout 2 Community Edition.</span></div><a href="/LICENCE.txt"><span data-text="license">Credits</span></a><a href="#home" data-name="up"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></div></footer>
+<footer><div class="wrap"><div><span data-text="legal">Project G.E.C.K. is a free, unofficial fan mod based on Fallout 2 Community Edition. It requires your own copy of Fallout 2 for PC. This project is not affiliated with, endorsed by or approved by Bethesda Softworks or ZeniMax Media. All rights to the original content and trademarks belong to their respective owners.</span></div><a href="/LICENCE.txt"><span data-text="license">Licenses</span></a><a href="#home" data-name="up"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a></div></footer>
 <dialog aria-labelledby="modalTitle">
   <div class="panel">
     <button id="close" class="square" data-name="close" autofocus><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></svg></button>

@@ -2,7 +2,7 @@
   'use strict';
   const $ = sel => document.querySelector(sel);
   const all = sel => Array.from(document.querySelectorAll(sel));
-  const isGate = !!$('.gate');
+  
   const storageKey = 'projectgeck.site.language';
   const paths = {cs:'/cz/', pl:'/pl/', en:'/en/'};
   const regions = {cs:'cs_CZ', pl:'pl_PL', en:'en_US'};
@@ -18,17 +18,16 @@
   function setLanguage(lang) {
     t = languages[lang];
     document.documentElement.lang = lang;
-    document.title = 'Project G.E.C.K.' + (isGate ? ' – ' + t.lockTitle : '');
-    $('meta[name=description]').content = isGate ? t.lockBody : t.lead;
+    document.title = 'Project G.E.C.K.';
+    $('meta[name=description]').content = t.lead;
     all('[data-text]').forEach(node => node.textContent = text(t, node.dataset.text));
     all('[data-name]').forEach(node => node.setAttribute('aria-label', text(t, node.dataset.name)));
     all('[data-lang]').forEach(node => node.setAttribute('aria-current', node.dataset.lang === lang));
     all('[data-home]').forEach(node => { node.href = paths[lang] + node.hash; });
-    if (!isGate) {
+    {
       $('meta[property="og:description"]').content = t.lead;
       $('meta[property="og:locale"]').content = regions[lang];
       $('link[rel="canonical"]').href = $('meta[property="og:url"]').content = 'https://projectgeck.cz'+paths[lang];
-      $('#play').href = '/Project-GECK.html?lang='+lang;
       $('#play').title = t.lockTitle;
       soundState();
     }
@@ -41,8 +40,7 @@
     try { localStorage.setItem(storageKey, lang); } catch {}
     try {
       const current = new URL(location.href);
-      if (isGate) current.searchParams.set('lang', lang);
-      else {
+      {
         current.pathname = paths[lang];
         current.searchParams.delete('lang');
       }
@@ -57,7 +55,7 @@
     btn.setAttribute('aria-label', btn.title);
   }
   setLanguage(initial);
-  if (isGate) return;
+
   const audio = $('#audio');
   audio.volume = 0.4;
   audio.addEventListener('play', soundState);

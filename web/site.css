@@ -16,7 +16,7 @@ img{display:block;max-width:100%;height:auto}
 .wrap{width:min(calc(100% - var(--gutter)*2),1520px);margin-inline:auto}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 header{height:var(--bar);position:sticky;z-index:4;top:0;background:#10110ff7;border-bottom:1px solid #d5b06b40;box-shadow:0 3px 20px #0002}
-.bar,.brand,nav,.langs,.actions,.actions a,.heading,.row,.controls,#sound,.cardTitle,footer .wrap,.locked{display:flex;align-items:center}
+.bar,.brand,nav,.langs,.actions,.actions :is(a,button),.heading,.row,.controls,#sound,.cardTitle,footer .wrap,.locked{display:flex;align-items:center}
 .bar{height:100%;justify-content:space-between;gap:16px;font:700 18px/1 var(--cond);letter-spacing:1px;text-transform:uppercase}
 .brand{font:700 23px/1 var(--head);letter-spacing:.018em;gap:12px;white-space:nowrap}
 .brand img{width:44px}
@@ -41,8 +41,8 @@ nav a:is(:hover,[aria-current]),.langs a:is(:hover,[aria-current=true]),.scroll:
 h1 img{width:100%;max-width:640px;margin-left:-.6%}
 .copy p{font-size:clamp(18px,1.43vw,24px);font-weight:450;line-height:1.54;max-width:25em;letter-spacing:.002em;margin:clamp(18px,1.7vw,32px) 0 clamp(28px,2.4vw,46px);text-shadow:0 2px 6px #000;color:#f1eee5;text-wrap:pretty}
 .actions{gap:16px}
-.actions a{font:700 clamp(19px,1.5vw,25px)/1 var(--cond);letter-spacing:.065em;justify-content:center;text-transform:uppercase;gap:12px;min-height:clamp(56px,4.35vw,76px);padding:0 1.65em;position:relative;isolation:isolate;transition:filter .2s,transform .2s}
-.actions a::before,.secondary::after{content:"";position:absolute;inset:0;clip-path:var(--cut);z-index:-1}
+.actions :is(a,button){font:700 clamp(19px,1.5vw,25px)/1 var(--cond);letter-spacing:.065em;justify-content:center;text-transform:uppercase;gap:12px;min-height:clamp(56px,4.35vw,76px);padding:0 1.65em;position:relative;isolation:isolate;transition:filter .2s,transform .2s}
+.actions :is(a,button)::before,.secondary::after{content:"";position:absolute;inset:0;clip-path:var(--cut);z-index:-1}
 .actions .primary{color:#171509;min-width:9.1em;font-size:clamp(21px,1.65vw,27px)}
 .primary::before{background:repeating-linear-gradient(120deg,transparent 0px 4px,#55370a0c 4px 7px) 99% 100%/20px 100% no-repeat,linear-gradient(110deg,#ffca65,#efab39)}
 .primary .icon{width:1.04em}
@@ -105,7 +105,7 @@ footer a{color:var(--paper);text-decoration:underline;text-underline-offset:4px}
 footer a:last-child{margin-left:auto;color:var(--gold);padding:10px}
 .gate .intro{min-height:calc(100svh - var(--bar))}
 .gate h1{font-size:clamp(44px,4.5vw,80px);text-wrap:balance}
-.gate .actions a{padding:0 1em}
+.gate .actions :is(a,button){padding:0 1em}
 .locked{gap:10px;color:var(--gold);--key:#151511;font:700 20px var(--cond);letter-spacing:3px;text-transform:uppercase;margin-bottom:18px}
 html:has(dialog[open]){overflow:hidden}
 dialog{background:#181915;color:var(--paper);border:1px solid #736143;max-width:94vw;width:610px;max-height:92dvh;padding:0;overscroll-behavior:contain}
@@ -133,7 +133,7 @@ h3{font-size:28px}
   :root{--gutter:5vw;--bar:70px}
   .copy{width:49%}
   h1 img{max-width:435px}
-  .actions a{padding:0 1.1em}
+  .actions :is(a,button){padding:0 1.1em}
   .actions .primary{min-width:8em}
   .brand{font-size:21px}
   .brand img{width:39px}
@@ -159,7 +159,7 @@ h3{font-size:28px}
   .intro{min-height:530px}
   .copy p{font-size:17px}
   .actions{gap:12px}
-  .actions a,.actions .primary,.gate .actions a{font-size:18px;gap:8px;padding:0 18px;min-height:52px}
+  .actions :is(a,button),.actions .primary,.gate .actions :is(a,button){font-size:18px;gap:8px;padding:0 18px;min-height:52px}
   .cards,.shots{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cardText{margin-top:46%}
   .cardTitle{font-size:23px}
@@ -182,9 +182,9 @@ h3{font-size:28px}
   h1 img{width:94%;margin:auto;max-width:410px;filter:drop-shadow(0 2px 6px #000a)}
   .copy p{margin:18px auto 24px;font-size:17px;line-height:1.55;text-wrap:balance}
   .actions{justify-content:center;gap:12px}
-  .actions a,.actions .primary,.gate .actions a{flex:auto;min-width:auto;min-height:54px;padding:0 12px;font-size:19px;letter-spacing:.04em}
+  .actions :is(a,button),.actions .primary,.gate .actions :is(a,button){flex:auto;min-width:auto;min-height:54px;padding:0 12px;font-size:19px;letter-spacing:.04em}
   .actions .primary{min-width:39%}
-  .gate .actions a{font-size:17px}
+  .gate .actions :is(a,button){font-size:17px}
   .scroll{display:none}
   #sound{top:12px;right:-5px;bottom:auto;padding:8px 11px;background:#0d0e0dba;border:1px solid #ecd7aa55;min-height:42px}
   #sound span{display:none}
@@ -218,14 +218,14 @@ h3{font-size:28px}
   .cardText>span+span{font-size:16px}
   .card::after{background:linear-gradient(0deg,#11120f,#11120fee 32%,#11120f80 48%,transparent 78%)}
   .gate .actions{flex-wrap:wrap}
-  .gate .actions a{min-width:46%}
+  .gate .actions :is(a,button){min-width:46%}
 }
 @media(max-width:380px){
   :root{--gutter:4.5vw}
   .bar{gap:3px}
   .langs a{padding-inline:8px;font-size:15px}
   .copy p{font-size:16px}
-  .actions a,.actions .primary{font-size:17px;gap:7px;padding:0 8px}
+  .actions :is(a,button),.actions .primary{font-size:17px;gap:7px;padding:0 8px}
   .cardTitle{font-size:21px}
   .cardText>span+span{font-size:15px}
 }
@@ -234,3 +234,12 @@ h3{font-size:28px}
   *,*::after,*::before{animation:none!important;transition:none!important}
 }
 
+
+.actions .primary:disabled{opacity:1;cursor:not-allowed;-webkit-text-fill-color:currentColor}
+.fan-note{color:#e2ddd0;line-height:1.45;font-size:15px;margin-top:18px;text-shadow:0 1px 5px #000}
+.fan-note strong{display:block;color:#ffcc74;font-size:16px;text-wrap:balance}
+.fan-note span{display:block;text-wrap:balance}
+footer .wrap>div{max-width:980px}
+footer a{flex-shrink:0}
+@media(min-width:951px){.intro{padding-top:55px;padding-bottom:72px}}
+@media(max-width:720px){.fan-note{font-size:14px;margin-top:14px}.fan-note strong{font-size:15px}}
