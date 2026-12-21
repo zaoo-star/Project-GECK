@@ -1,9 +1,7 @@
-# Project G.E.C.K. • aktualizace osobní verze
+# Project G.E.C.K.
 
-Tato větev slouží k aktualizaci stávající instalace pro Android s identifikátorem `cz.osada.personal`. Aktualizační balíček neobsahuje herní data. Používá soubory a osadu uložené v telefonu. Hru před aktualizací neodinstalovávej.
+**CZ** · Distribuce hry a automatické aktualizace jsou dočasně pozastavené. Pokud už hru máš, neodinstalovávej ji. Osadu si můžeš zálohovat do souboru `.geck`. [O hře](https://projectgeck.cz/cz/)
 
-Od verze 0.38 se na úvodní obrazovce při spuštění vyhledá a stáhne nová verze. Kdykoliv můžeš klepnout na **Ověřit vydání**. Po kontrole balíčku klepni na **Aktualizovat** a potvrď instalaci v Androidu. Pokud přímá instalace není dostupná, vyber **Uložit APK** a otevři uložený soubor. Do osady můžeš vstoupit i offline.
+**PL** · Pobieranie gry i automatyczne aktualizacje są tymczasowo wstrzymane. Jeśli masz już grę, nie odinstalowuj jej. Możesz zapisać kopię swojej osady w pliku `.geck`. [O grze](https://projectgeck.cz/pl/)
 
-Pro [veřejnou variantu](https://github.com/zaoo-star/Project-GECK/tree/main) slouží samostatná větev main. Obě varianty používají různé úložiště.
-
-Jde o bezplatnou neoficiální úpravu Fallout 2 Community Edition s režimem správy osady a dotykovým ovládáním. Autorem původního enginu je alexbatalov s přispěvateli. Licence a oznámení o úpravách najdeš v aplikaci pod **Licence a autoři**.
+**EN** · Game downloads and automatic updates are temporarily paused. If you already have the game, keep it installed. You can back up your settlement to a `.geck` file. [About the game](https://projectgeck.cz/en/)
