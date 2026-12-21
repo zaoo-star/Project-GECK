@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="196" viewBox="0 0 600 196">
+  <defs>
+    <filter id="ink" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".44 .31" numOctaves="3" seed="42" result="dust"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".028 .055" numOctaves="4" seed="78" result="wear"/>
+      <feComposite in="dust" in2="wear" operator="arithmetic" k2=".74" k3=".26"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  9 0 0 0 -2.22" result="holes"/>
+      <feDisplacementMap in="SourceGraphic" in2="dust" scale="2.3" xChannelSelector="R" yChannelSelector="G"/>
+      <feComposite in2="holes" operator="in"/>
+    </filter>
+    <linearGradient id="sand" x2="0" y2="100%"><stop stop-color="#fff5db"/><stop offset="1" stop-color="#dfd0b2"/></linearGradient>
+    <path id="rule" d="M2 14h113l-3 5H2Zm119 0h9l-3 5h-9zm15 0h9l-3 5h-9z"/>
+    <path id="period" d="M0 0h28v29H0z"/>
+  </defs>
+  <g filter="url(#ink)">
+    <g fill="#f5b444">
+      <use href="#rule"/><use href="#rule" transform="translate(600)scale(-1 1)"/>
+      <path fill-rule="evenodd" d="M169 2h22l5 5v10l-5 5h-14v9h-8zm8 6v8h10l1-1V9l-1-1zM210 2h22l5 5v10l-5 4 7 10h-9l-6-10h-6v10h-8zm8 6v7h10l1-1V9l-1-1zM256 2h18l5 5v19l-5 5h-18l-5-5V7zm4 6-1 1v15l1 1h10l1-1V9l-1-1zM308 2h8v24l-5 5h-15l-5-5v-8h8v6l1 1h7l1-1zM332 2h25v6h-17v5h14v6h-14v6h17v6h-25zm44 0h16l5 5v6h-8V9l-1-1h-8l-1 1v15l1 1h8l1-1v-4h8v6l-5 5h-16l-5-5V7zm32 0h27v6h-10v23h-7V8h-10z"/>
+    </g>
+    <g fill="url(#sand)" transform="translate(2 51)">
+      <path d="M18 0h73l18 18v28H73V31l-3-3H40l-3 3v80l3 3h30l3-3V88H53V61h56v64l-18 17H18L0 125V18Z"/>
+      <use href="#period" x="118" y="113"/>
+      <path d="M159 0h95v29h-58v26h48v29h-48v29h58v29h-95z"/>
+      <use href="#period" x="263" y="113"/>
+      <path d="M322 0h71l18 18v33h-37V31l-3-3h-27l-3 3v80l3 3h27l3-3V91h37v34l-18 17h-71l-18-17V18Z"/>
+      <use href="#period" x="420" y="113"/>
+      <path d="M461 0h37v57l32-57h39l-41 67 41 75h-41l-30-63v63h-37Z"/>
+      <use href="#period" x="568" y="113"/>
+    </g>
+  </g>
+</svg>
