@@ -1,5 +1,9 @@
 const languages = {
   "cs": {
+    "facebook": {
+      "followers": "sledujících",
+      "checked": "Ověřeno 23. 12. 2026"
+    },
     "nav": [
       "Úvod",
       "O hře",
@@ -99,6 +103,10 @@ const languages = {
     "tag": "Neoficiální fanouškovský mód pro Fallout 2"
   },
   "pl": {
+    "facebook": {
+      "followers": "obserwujących",
+      "checked": "Sprawdzono 23.12.2026"
+    },
     "nav": [
       "Start",
       "O grze",
@@ -198,6 +206,10 @@ const languages = {
     "tag": "Nieoficjalna modyfikacja fanowska do Fallout 2"
   },
   "en": {
+    "facebook": {
+      "followers": "followers",
+      "checked": "Verified 23 Dec 2026"
+    },
     "nav": [
       "Home",
       "About",

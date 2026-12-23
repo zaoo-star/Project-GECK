@@ -243,3 +243,26 @@ footer .wrap>div{max-width:980px}
 footer a{flex-shrink:0}
 @media(min-width:951px){.intro{padding-top:55px;padding-bottom:72px}}
 @media(max-width:720px){.fan-note{font-size:14px;margin-top:14px}.fan-note strong{font-size:15px}}
+
+/* Project GECK on Facebook */
+.facebook{
+  display:flex;align-items:center;gap:10px;width:fit-content;max-width:100%;
+  margin-top:19px;min-height:48px;text-align:left;
+  text-shadow:0 1px 5px #000;line-height:1.15
+}
+.facebook .fb-mark{flex:none;color:var(--paper)}
+.fb-label{font:700 19px/1 var(--cond);letter-spacing:.06em;text-transform:uppercase}
+.fb-stats{display:grid;gap:3px;border-left:1px solid #d5b06b75;padding-left:16px;margin-left:6px;font-size:15px}
+.fb-stats strong{color:var(--gold);font:700 21px/1 var(--cond);letter-spacing:.04em}
+.fb-stats time{font-size:13px;color:#c9c4b8}
+.facebook .icon{height:20px;width:20px;color:var(--gold)}
+.facebook:is(:hover,:focus-visible) :is(.fb-mark,.fb-label){color:var(--gold)}
+@media(min-width:721px) and (max-width:850px){.intro{padding-bottom:72px}}
+@media(min-width:851px){.intro{padding-bottom:30px}}
+@media(max-width:720px){.facebook{margin:18px auto 0}}
+@media(max-width:380px){
+  .facebook{gap:7px}
+  .fb-label{font-size:17px}
+  .fb-stats{padding-left:10px;margin-left:3px;font-size:14px}
+  .fb-stats time{font-size:12px}
+}
