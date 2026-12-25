@@ -66,6 +66,49 @@
     try { await audio.play(); }
     catch { soundState(); $('#sound [data-text]').textContent = t.sound[2]; }
   });
+  const movie = $('#film');
+  const cover = $('.film-play');
+  const chapters = $('.film-chapters');
+  function showControls() {
+    cover.hidden = true;
+    movie.controls = true;
+  }
+  function showFallback() {
+    showControls();
+    chapters.hidden = true;
+    $('.film-fallback').hidden = false;
+  }
+  let cue;
+  function playMovie(seconds) {
+    showControls();
+    cue = seconds;
+    if (movie.readyState >= 1) movie.currentTime = seconds;
+    movie.play().catch(() => {
+      showControls();
+      if (movie.error) showFallback();
+    });
+    const rect = movie.getBoundingClientRect();
+    if (rect.top < $('header').offsetHeight || rect.bottom > innerHeight) {
+      movie.scrollIntoView({block:'center'});
+    }
+  }
+  movie.addEventListener('loadedmetadata', () => {
+    if (cue != null) movie.currentTime = cue;
+    cue = null;
+  });
+  movie.addEventListener('play', () => { showControls(); audio.pause(); });
+  audio.addEventListener('play', () => movie.pause());
+  movie.addEventListener('error', showFallback);
+  if (movie.canPlayType('video/mp4') && !movie.error) {
+    movie.controls = false;
+    cover.hidden = false;
+    chapters.hidden = false;
+    cover.addEventListener('click', () => {
+      playMovie(0);
+      movie.focus({preventScroll:true});
+    });
+    all('[data-seek]').forEach(btn => btn.addEventListener('click', () => playMovie(Number(btn.dataset.seek))));
+  } else showFallback();
   const menu = $('#menu'), nav = $('#nav'), links = all('nav a');
   function openMenu(open) {
     nav.classList.toggle('open', open);
@@ -116,10 +159,10 @@
       $('#details').append(p);
     }
     dialog.scrollTop = 0;
-    if (!dialog.open) dialog.showModal();
+    if (!dialog.open) { movie.pause(); dialog.showModal(); }
   }
   all('.card').forEach((el,i) => el.addEventListener('click', () => { mode = 'features'; show(i); }));
-  all('.shot, #preview').forEach(el => el.addEventListener('click', e => {
+  all('.shot').forEach(el => el.addEventListener('click', e => {
     e.preventDefault();
     mode = 'gallery';
     show(Number(el.dataset.shot || 0));

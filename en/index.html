@@ -17,10 +17,10 @@
   <link rel="alternate" hreflang="x-default" href="https://projectgeck.cz/">
   <link rel="icon" href="/web/gear.svg">
   <link rel="preload" href="/web/valley.webp" as="image">
-  <link rel="stylesheet" href="/web/site.css?v=gallery49">
+  <link rel="stylesheet" href="/web/site.css?v=film49">
   <link rel="stylesheet" href="/web/letter.css?v=1">
-  <script defer src="/web/languages.js?v=gallery49"></script>
-  <script defer src="/web/site.js?v=gallery49"></script>
+  <script defer src="/web/languages.js?v=film49"></script>
+  <script defer src="/web/site.js?v=film49"></script>
   <noscript><style>#sound,#menu,.scroll,.cardTitle .icon:last-child,.shot .icon{display:none}.card,.shot{cursor:default}</style></noscript>
 </head>
 <body id="home">
@@ -34,7 +34,7 @@
         <p data-text="lead">Build a settlement in the wasteland. Assign jobs, lead expeditions and defend your home in turn-based combat.</p>
         <div class="actions">
           <button class="primary" id="play" type="button" disabled aria-describedby="state"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="1.8" fill="currentColor" stroke="none"/><path stroke-width="2.6" d="M7 10V7a5 5 0 0 1 10 0v3"/><path d="M12 15v2" stroke="var(--key,#efb64d)" stroke-width="2.5"/></svg><span data-text="play">Play</span></button>
-          <a class="secondary" id="preview" href="#gallery" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1.4"/><circle cx="8.5" cy="9.5" r="1.7"/><path d="m3.7 18 5-5 3.2 3 4.7-5 4.4 4.5"/></svg><span data-text="preview">Screenshots</span></a>
+          <a class="secondary" id="preview" href="#gallery"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3.5v17L20 12z"/></svg><span data-text="preview">Video &amp; gallery</span></a>
           </div>
         <div class="fan-note"><strong data-text="tag">Unofficial fan mod for Fallout 2</strong><span id="state" data-text="lockTitle">Playing and downloading the game are currently unavailable on this site.</span></div>
         <a class="facebook" href="https://www.facebook.com/profile.php?id=61597878950197" target="_blank" rel="noopener noreferrer">
@@ -83,6 +83,25 @@
   </section>
   <section class="wrap block" id="gallery">
     <div class="heading"><i aria-hidden="true"></i><h2 data-text="galleryHeading">Inside the game</h2></div>
+    <div class="film">
+      <div class="film-screen">
+        <video id="film" aria-labelledby="film-title" width="1280" height="720" controls playsinline preload="none" poster="/web/settlement-day.webp" src="/web/geck-graphics-2-9-49.mp4">
+          <a data-text="filmLink" href="/web/geck-graphics-2-9-49.mp4">Open the MP4 video</a>
+        </video>
+        <button type="button" class="film-play" data-name="filmPlay" aria-label="Play video" aria-controls="film" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8v16.4L20 12z"/></svg></button>
+      </div>
+      <div class="film-info">
+        <div class="film-meta"><span>Project G.E.C.K. &nbsp; / &nbsp; 2.9.49</span><time datetime="PT1M">01:00</time></div>
+        <h3 id="film-title" data-text="filmTitle">Graphics showcase</h3>
+        <div class="film-chapters" hidden>
+          <button type="button" data-seek="4" aria-controls="film"><time datetime="PT4S">00:04</time><span data-text="filmParts.0">Classic and Ultra HD</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+          <button type="button" data-seek="10" aria-controls="film"><time datetime="PT10S">00:10</time><span data-text="filmParts.1">Rain and freezing puddles</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+          <button type="button" data-seek="21" aria-controls="film"><time datetime="PT21S">00:21</time><span data-text="filmParts.2">Footprints in snow and the thaw</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+          <button type="button" data-seek="36" aria-controls="film"><time datetime="PT36S">00:36</time><span data-text="filmParts.3">Shadows and night lighting</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+        <a class="film-fallback" data-text="filmLink" href="/web/geck-graphics-2-9-49.mp4" hidden>Open the MP4 video</a>
+      </div>
+    </div>
     <h3 data-text="seasons">The settlement through the seasons</h3>
     <div class="shots"><button class="shot" data-shot="0" aria-haspopup="dialog">
   <img loading="lazy" src="/web/settlement-rain.webp" width="1280" height="720" alt=""><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M9 20H4v-5m11 5h5v-5"/></svg><span data-text="gallery.0">Rain on tin roofs</span>
