@@ -88,6 +88,7 @@
     if (supported(value) && !fromPath() && !new URLSearchParams(location.search).has('lang')) setLanguage(value);
   });
   section();
+  const shots = all('.shot img');
   const dialog = $('#media').closest('dialog');
   let mode, index, touch;
   function show(next) {
@@ -98,7 +99,10 @@
     const media = document.createElement(isShot ? 'img' : 'div');
     if (isShot) {
       media.alt = list[index];
-      media.src = '/web/shot'+index+'.webp';
+      const shot = shots[index];
+      media.width = Number(shot.getAttribute('width'));
+      media.height = Number(shot.getAttribute('height'));
+      media.src = shot.src;
     } else {
       media.className = 'art a'+index;
     }

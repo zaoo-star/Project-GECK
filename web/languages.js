@@ -63,7 +63,15 @@ const languages = {
         "Obchoduj se zásobami, přijímej zakázky a sleduj vztahy s jednotlivými městy. V osadě můžeš upravit ceny i daně."
       ]
     ],
+    "seasons": "Osada v proměnách počasí",
+    "gameplay": "Výpravy, boj a správa osady",
     "gallery": [
+      "Déšť na plechových střechách",
+      "Dlouhé stíny při západu slunce",
+      "Stopy osadníků ve sněhu",
+      "Zamrzlé kaluže u studny",
+      "Sníh na střechách pomalu taje",
+      "Světla v oknech po setmění",
       "Boj u skladu zbraní v New Renu",
       "Knotova karta osadníka",
       "Průzkum Vaultu 15",
@@ -162,7 +170,15 @@ const languages = {
         "Handluj zapasami, podejmuj się zleceń i śledź stosunki z miastami. W swojej osadzie możesz ustalać ceny i podatki."
       ]
     ],
+    "seasons": "Osada w każdą pogodę",
+    "gameplay": "Wyprawy, walka i zarządzanie osadą",
     "gallery": [
+      "Deszcz na blaszanych dachach",
+      "Długie cienie o zachodzie słońca",
+      "Ślady osadników na śniegu",
+      "Zamarznięte kałuże przy studni",
+      "Śnieg na dachach powoli topnieje",
+      "Światła w oknach po zmroku",
       "Walka przy składzie broni w Nowym Reno",
       "Karta osadnika",
       "Eksploracja Krypty 15",
@@ -261,7 +277,15 @@ const languages = {
         "Trade supplies, take contracts and track your standing in each town. Back home, you control local prices and taxes."
       ]
     ],
+    "seasons": "The settlement through the seasons",
+    "gameplay": "Expeditions, combat and settlement management",
     "gallery": [
+      "Rain on tin roofs",
+      "Long shadows at sunset",
+      "Settlers’ footprints in the snow",
+      "Frozen puddles by the well",
+      "Snow melting on the rooftops",
+      "Window lights after dark",
       "Fighting at the New Reno arms depot",
       "Settler profile",
       "Exploring Vault 15",
