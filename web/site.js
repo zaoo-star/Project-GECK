@@ -12,7 +12,8 @@
   let saved;
   try { saved = localStorage.getItem(storageKey); } catch {}
   const supported = lang => Object.hasOwn(languages, lang);
-  const initial = supported(locale) ? locale : fromPath() || (supported(saved) ? saved : 'cs');
+  const browserLanguage = (navigator.language || '').split('-')[0];
+  const initial = supported(locale) ? locale : fromPath() || (supported(saved) ? saved : supported(browserLanguage) ? browserLanguage : 'cs');
   const text = (base, key) => key.split('.').reduce((value,k) => value[k], base);
   let t;
   function setLanguage(lang) {
@@ -87,7 +88,7 @@
     if (supported(value) && !fromPath() && !new URLSearchParams(location.search).has('lang')) setLanguage(value);
   });
   section();
-  const dialog = $('dialog');
+  const dialog = $('#media').closest('dialog');
   let mode, index, touch;
   function show(next) {
     const list = t[mode];
@@ -137,4 +138,19 @@
     if (Math.abs(dx) > Math.max(55, Math.abs(dy)*2)) show(index + (dx > 0 ? -1 : 1));
     touch = null;
   }, {passive:true});
+})();
+
+(() => {
+  const letter = document.getElementById('bethesda-letter');
+  if (!letter || typeof letter.showModal !== 'function') return;
+  const key = 'projectgeck.bethesda-letter.v1.dismissed';
+  try { if (sessionStorage.getItem(key) === 'yes') return; } catch {}
+  for (const button of letter.querySelectorAll('[data-dismiss]')) {
+    button.addEventListener('click', () => letter.close());
+  }
+  letter.addEventListener('close', () => {
+    try { sessionStorage.setItem(key, 'yes'); } catch {}
+    document.querySelector('header .brand')?.focus({preventScroll:true});
+  }, {once:true});
+  letter.showModal();
 })();

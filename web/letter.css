@@ -1,0 +1,73 @@
+/* The letter and gallery are independent native dialogs. */
+#bethesda-letter{position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;overflow:auto;overscroll-behavior:contain;border:0;padding:0;background:#111312}
+#bethesda-letter:not([open]){display:none}
+#bethesda-letter::backdrop{background:#111312;backdrop-filter:none}
+#bethesda-letter{color-scheme:dark;--amber:#f6bc60;--ivory:#fff3d4;--slate:#111312;--body:#e7e4da;--inset:clamp(34px,6.35vw,128px)}
+#bethesda-letter{margin:0;color:var(--body);font:clamp(16px,1.255vw,20px)/1.53 "Segoe UI",Arial,sans-serif; -webkit-font-smoothing:antialiased}
+#bethesda-letter .scene,#bethesda-letter .scene::after{position:fixed;inset:0;pointer-events:none}
+#bethesda-letter .scene{background:url('/web/valley.webp') 75% 48% / cover no-repeat;}
+#bethesda-letter .scene::after{content:'';background:linear-gradient(90deg,#0d100ffc 1%,#0d100ff7 27%,#0d100fee 42%,#0d100fbf 51%,#0d100f0a 69%,transparent 100%),linear-gradient(180deg,#0b0c0dc9,transparent 23%,transparent 72%,#0f1211c9)}
+#bethesda-letter .letter-inner{position:relative;max-width:2100px;margin:0 auto}
+#bethesda-letter .letter-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:clamp(24px,3.8vh,64px) var(--inset) 0}
+#bethesda-letter .letter-brand{font:700 clamp(20px,1.62vw,28px)/1 Oswald,Impact,sans-serif;text-transform:uppercase;display:flex;align-items:center;gap:13px;letter-spacing:.03em;color:var(--ivory)}
+#bethesda-letter .letter-brand img{width:1.75em;height:auto}
+#bethesda-letter article{width:min(43%,730px);margin-left:var(--inset);padding:clamp(38px,6vh,90px) 0 clamp(40px,6vh,90px)}
+#bethesda-letter .kicker{display:flex;align-items:center;gap:14px;color:var(--amber);font:700 clamp(16px,1.2vw,21px)/1.2 Barlow,Impact,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+#bethesda-letter .kicker::before{content:'';width:38px;height:2px;background:currentColor;box-shadow:8px 0 0 -0.5px currentColor;flex:none;margin-right:7px}
+#bethesda-letter h2{text-transform:none;font:700 clamp(47px,4.7vw,87px)/1.1 Oswald,Impact,sans-serif;color:var(--ivory);margin:.29em 0 .50em;letter-spacing:-.02em}
+#bethesda-letter h2 span{display:block;text-transform:uppercase}
+#bethesda-letter h2 em{display:block;font:italic normal 1em/1.05 Georgia,"Times New Roman",serif;color:#f6c175;margin:0.065em 0 0 -0.018em;letter-spacing:-.046em}
+#bethesda-letter p{margin:0 0 .85em;text-wrap:pretty}
+#bethesda-letter .hello{margin-bottom:.22em;font-weight:600;color:#fff4db}
+#bethesda-letter .thought{padding-left:1em;border-left:2px solid var(--amber);margin:1.08em 0 1.05em;max-width:28em;font:italic 1.26em/1.35 Georgia,'Times New Roman',serif;color:#ffe1a6;text-wrap:pretty}
+#bethesda-letter .bye{margin:0}
+#bethesda-letter .author{display:flex;align-items:center;gap:1.05em;margin-top:.85em;color:#d4cbb9;flex-wrap:wrap}
+#bethesda-letter .author em{font:normal clamp(27px,2.2vw,38px)/1.4 'Segoe Script','Bradley Hand',cursive;transform:rotate(-4deg);color:#ffc579}
+#bethesda-letter .author span{padding-left:1.1em;border-left:1px solid #e8c88965;font:700 clamp(14px,1.05vw,19px)/1.2 Barlow,Arial,sans-serif;letter-spacing:.105em;text-transform:uppercase}
+@media(min-width:1000px) and (max-height:850px){
+ #bethesda-letter article{padding-top:32px;padding-bottom:32px;width:min(45%,710px)}
+ #bethesda-letter{font-size:clamp(16px,1.19vw,18px);line-height:1.46}
+ #bethesda-letter h2{font-size:clamp(45px,4.1vw,67px);margin-bottom:.4em}
+ #bethesda-letter .thought{margin:.75em 0}
+ #bethesda-letter .letter-bar{padding-top:22px}
+}
+@media(max-width:1070px){
+ #bethesda-letter article{width:50%}
+ #bethesda-letter .scene{background-position:76% 50%}
+ #bethesda-letter .scene::after{background:linear-gradient(90deg,#0d100ffc 4%,#0d100feb 39%,#0d100fd9 50%,#0d100f30 70%,transparent), linear-gradient(#0b0f10bb,transparent 26%,#0b0f1044)}
+}
+@media(max-width:850px){
+ #bethesda-letter{--inset:clamp(22px,6.5vw,58px);--sky:clamp(295px,73vw,490px)}
+ #bethesda-letter .scene{position:absolute;height:var(--sky);background-position:88% 52%}
+ #bethesda-letter .scene::after{position:absolute;background:linear-gradient(180deg,#0d0f0ee6,transparent 31%,#11131204 45%,#1113128a 72%,#111312 100%)}
+ #bethesda-letter article{padding:0 0 40px;margin:calc(var(--sky) - 117px) auto 0;width:calc(100% - var(--inset)*2);max-width:630px}
+ #bethesda-letter .letter-bar{padding:14px var(--inset) 0}
+ #bethesda-letter .letter-brand{gap:9px;font-size:19px}
+ #bethesda-letter .letter-brand img{width:34px}
+ #bethesda-letter .kicker{font-size:16px;letter-spacing:.1em;gap:10px}
+ #bethesda-letter .kicker::before{width:24px}
+ #bethesda-letter h2{font-size:clamp(34px,10.48vw,66px);margin:.38em 0 .62em}
+ #bethesda-letter .thought{font-size:1.27em}
+ #bethesda-letter{font-size:clamp(16px,3.75vw,18px);line-height:1.55}
+ #bethesda-letter .author{gap:13px}
+}
+@media(max-width:374px){
+ #bethesda-letter{--inset:18px}
+ #bethesda-letter .letter-brand{font-size:16px;gap:6px}
+ #bethesda-letter .letter-brand img{width:27px}
+ #bethesda-letter .kicker{font-size:14px}
+ #bethesda-letter .author span{padding-left:10px;font-size:13px;letter-spacing:.06em}
+}
+#bethesda-letter .dismiss,#bethesda-letter .enter-site{display:inline-flex;align-items:center;justify-content:center;min-height:46px;color:var(--ivory);border:1px solid #ffe6b989;background:#10110ee0;transition:background .16s,color .16s}
+#bethesda-letter .dismiss{width:46px;flex-shrink:0;border-radius:50%}
+#bethesda-letter .enter-site{margin-top:1.05em;gap:21px;padding:.62em 1.15em;font:700 19px/1.1 Barlow,'Arial Narrow',sans-serif;letter-spacing:.065em;text-transform:uppercase;border-color:var(--amber);color:var(--amber);border-radius:3px}
+#bethesda-letter button:hover,#bethesda-letter button:focus-visible{color:#15110b;background:var(--amber);border-color:var(--amber)}
+#bethesda-letter button:focus-visible{outline:2px solid #fff4d8;outline-offset:4px}
+#bethesda-letter .letter-inner{isolation:isolate}
+#bethesda-letter .letter-bar{position:relative}
+#bethesda-letter .letter-bar svg{pointer-events:none}
+@media(min-width:1071px) and (max-height:1000px){
+ #bethesda-letter article{padding-top:clamp(23px,3.8vh,38px);padding-bottom:30px}
+ #bethesda-letter .letter-bar{padding-top:24px}
+ #bethesda-letter .thought{margin:.85em 0}
+}
